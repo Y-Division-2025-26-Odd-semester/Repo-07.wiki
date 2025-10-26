@@ -8,3 +8,17 @@
 |6|N/A|Spring(Return Spring)|Energy Storage/Return (Pushes punch back up after stroke)
 |7|N/A|Scrap Chute/Dustbin|Waste Collection (Directs punched material 'slugs')|
 |8|N/A|Slug Ejector(pins/springs)|Ejection/Removal (Prevents punched scrap from sticking to the punch)| 
+
+
+WORKING PRINCIPLE
+A manual punching machine operates on the principle of shearing and deformation, forcing a sharp punch through a material and into a die. 
+
+1.MATERIAL PREPARATION: The workpiece is cleaned and positioned flat and smooth on the press bed.
+
+2.PUNCH AND DIE SELECTION: An interchangeable punch and die set is chosen to match the required hole size and shape.
+
+3.ACTIVATION: The operator applies force via a lever or pedal. In hydraulic models, this force pressurizes fluid to drive the punch.
+
+4.SHEARING: The punch descends with enough force to shear the material against the fixed die, creating a clean hole.
+
+5.EJECTION: The cut material (slug) is ejected, often with the help of gravity or a spring mechanism, and the punch retracts. 
