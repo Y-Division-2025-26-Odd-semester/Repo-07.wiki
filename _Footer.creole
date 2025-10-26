@@ -23,9 +23,9 @@ A manual punching machine operates on the principle of shearing and deformation,
 
 5.EJECTION: The cut material (slug) is ejected, often with the help of gravity or a spring mechanism, and the punch retracts. 
 
-SIGNIFICANCE
+SIGNIFICANCE:
 
-Manual punching machines are significant due to their affordability, simplicity, and versatility, making them crucial for industries like packaging, printing, textiles, and metal fabrication. They are a cost-effective option for small businesses, require minimal training to operate, and can be used on a variety of materials, allowing for adaptable production needs. Their precision and ability to create clean holes are vital for creating products with specific functional or aesthetic requirements. 
+          Manual punching machines are significant due to their affordability, simplicity, and versatility, making them crucial for industries like packaging, printing, textiles, and metal fabrication. They are a cost-effective option for small businesses, require minimal training to operate, and can be used on a variety of materials, allowing for adaptable production needs. Their precision and ability to create clean holes are vital for creating products with specific functional or aesthetic requirements. 
 
 Key significance of manual punching machines:
 
