@@ -1,0 +1,12 @@
+|Sl no| Components or parts used|Mechanisms/Working principle identified|links|
+| |Electronics|            Mechanical|  
+|1| N/A|              Base/Frame|   Structural Support/Foundation for all parts|     
+|2| N/A| Punch| Shearing action (Clears material by plastic deformation|
+|3| N/A| Die or Die plate|Shearing Action / Defines hole shape and size|
+|4|N/A| Lever/Handle|Simple Lever Mechanism (Multiplies manual input force)|
+|5|N/A|Ram/Plunger|Slider-Crank/Rack and Pinion (Converts lever rotation to linear punch motion)|
+|6| N/A|Guide plate/Stop|Positioning/Alignment (Ensures correct workpiece placement)|
+|7|N/A|Mechanical Clamps|Clamping Mechanism (Holds workpiece securely during punching)|
+|8|N/A|Spring(Return Spring)|Energy Storage/Return (Pushes punch back up after stroke)
+|9|N/A|Scrap Chute/Dustbin|Waste Collection (Directs punched material 'slugs')|
+|10|N/A|Slug Ejector(pins/springs)|Ejection/Removal (Prevents punched scrap from sticking to the punch)| 
