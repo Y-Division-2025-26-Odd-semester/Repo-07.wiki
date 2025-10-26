@@ -10,7 +10,7 @@
 |8|N/A|Slug Ejector(pins/springs)|https://cdn.thefabricator.com/a/die-basics-101-part-xi-spring-ejectors-diagram.jpg| 
 
 
-1.1WORKING PRINCIPLE
+1.1 WORKING PRINCIPLE
 A manual punching machine operates on the principle of shearing and deformation, forcing a sharp punch through a material and into a die. 
 
 1.MATERIAL PREPARATION: The workpiece is cleaned and positioned flat and smooth on the press bed.
@@ -27,7 +27,7 @@ A manual punching machine operates on the principle of shearing and deformation,
 
           Manual punching machines are significant due to their affordability, simplicity, and versatility, making them crucial for industries like packaging, printing, textiles, and metal fabrication. They are a cost-effective option for small businesses, require minimal training to operate, and can be used on a variety of materials, allowing for adaptable production needs. Their precision and ability to create clean holes are vital for creating products with specific functional or aesthetic requirements. 
 
-1.3 Key significance of manual punching machines:
+1.3 KEY SIGNIFICANCE OF MANUAL PUNCHING MACHINE:
 
 1.Cost-effectiveness: They are cheaper than automated alternatives, making them ideal for businesses with smaller budgets.
 
@@ -39,7 +39,7 @@ A manual punching machine operates on the principle of shearing and deformation,
 
 5.Applications: They are used in many industries for various purposes, including creating holes for fastening, enabling ventilation or drainage, and enhancing aesthetic appeal. 
 
-1.4Advantages:
+1.4 ADVANTAGES:
 
 1.Control and precision: The operator has a high degree of manual control over the force and depth of the punch, making them ideal for delicate or intricate tasks.
 
@@ -47,7 +47,7 @@ A manual punching machine operates on the principle of shearing and deformation,
 
 3.No power needed: Can be operated in locations without an electric or hydraulic power supply.
 
-1.5Limitations:
+1.5 LIMITATIONS:
 
 1.Limited power: Force is restricted by the operator's strength, making them unsuitable for thick or hard materials.
 
