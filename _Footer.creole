@@ -2,12 +2,12 @@
 | |Electronics|            Mechanical|  
 |1| N/A| Base/Frame|  https://lh6.googleusercontent.com/2Aa9Tws3YpCvuHO0T-slwYrC0Tmiz64iLPpLz9PtPXkgYud-CxHtmCviqnAKeGq46WR4Ll071pbMq0dN8ixoGsE0tUxTKWn99ytv57XDyGqGtdMRiwgNDhmkhhcIf5MTG_cVQCv2XSVfu4MGIQ|     
 |2| N/A| Punch| https://d2t1xqejof9utc.cloudfront.net/files/43303/02%20THEORY%20OF%20SHEARING.pdf?1409934040|
-|3| N/A| Die or Die plate|Shearing Action / Defines hole shape and size|
+|3| N/A| Die or Die plate|https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIJKQjBlCbyXS0Kw0TFjRnQ8K0rZimj2mh8A&s|
 |4|N/A| Lever/Handle|https://m.media-amazon.com/images/I/51ghkKyz9AL._AC_UF350,350_QL80_.jpg|
 |5|N/A|Mechanical Clamps|Clamping Mechanism (Holds workpiece securely during punching)|
-|6|N/A|Spring(Return Spring)|Energy Storage/Return (Pushes punch back up after stroke)
-|7|N/A|Scrap Chute/Dustbin|Waste Collection (Directs punched material 'slugs')|
-|8|N/A|Slug Ejector(pins/springs)|Ejection/Removal (Prevents punched scrap from sticking to the punch)| 
+|6|N/A|Spring(Return Spring)|https://s.alicdn.com/@sc04/kf/H838cbe3fa7754ea894fb3a228cc0d5fbq/Custom-Stainless-Steel-Compression-Spring-High-Strength-Punching-Ball-Spring-Table-Boxing-Speed-Ball-Spring.png_300x300.jpg|
+|7|N/A|Scrap Chute/Dustbin|https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4KpfyCC1Fx1rlnoundFTMia1d4LryH3b6CGwsKcGkioirRqQu2HTk5X9IGoc5TmLEdBc&usqp=CAU|
+|8|N/A|Slug Ejector(pins/springs)|https://cdn.thefabricator.com/a/die-basics-101-part-xi-spring-ejectors-diagram.jpg| 
 
 
 WORKING PRINCIPLE
