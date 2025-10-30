@@ -6,16 +6,16 @@
 |2| Whether the machine should be portable?                  | The machine should be portable | Objective|
 |3|Where do the machine stores waste after punching         | A small dustbin attached to it t store waste material after punching | Function|
 |4| How much machine can cost?                               | less than 3000 | Constraint|
-|5| How it can be user friendly?                        | It can be portable and everyone can use it because of its simple efficient design. | Objective|
+|5| How can it be user friendly?                        | It can be portable and everyone can use it because of its simple efficient design. | Objective|
 |6| How a  punching machine become is more effective ?      | It is more effective because it can punch more clean neat holes | Objective|
 |7| What should be it's weight for carrying easily?         | It should be under 3kg. | Constraint|
-|8| Why it was more effective and ecofrie,ndly ?          | It can correctly hold paper and punch perfect holes without wasting extra paper | Objective|
+|8| how is it effective and ecofriendly ?                  | It can correctly hold paper and punch perfect holes without wasting extra paper | Objective|
 |9| What about the scrape?                                  | the machine will remove it | Function|
-|10| What will the dimensions of the machine                | less than 2 feet*2 feet*2 feet | Constraint|
+|10| What will the dimensions of the machine                | less than 1.5 feet*1.5 feet*.5 feet | Constraint|
 |11| Material thickness limit                               | Upto 1cm | Constraint
 |12| limited to available shapes and die shapes             | the machine should be able to punch round an square shapes | Constraint|
 |13| What material will it able to punch ?                  | Paper | Objective|
-|14| Is maintenance very important for punching machine?   | Maintenance is important but not that much. | Objective|
+|14| Is maintenance very important for punching machine?   | low maintenance  | Objective|
 |15| What will be the main advantages of the  punching machine ? | Low manual effort,high production etc | Objective|
 |16| What will be height of the machine?                    | Height will be less than 2 feet. | Constraint|
 |17| How can safety be improved in the punching machine?    | By covering the parts of machine | Objective|
@@ -49,7 +49,7 @@ according to the clients objectives  punching machine should be manual not autom
 
 2.The weight should less than 3kg   
 
-3.The dimensions should be less than 2*2*2(feet)
+3.The dimensions should be less than 1.5*1.5*1.5(feet)
 
 4.Material thickness should be less than 1 cm 
 
