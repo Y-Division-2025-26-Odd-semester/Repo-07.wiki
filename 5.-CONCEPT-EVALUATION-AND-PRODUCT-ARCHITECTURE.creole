@@ -74,21 +74,21 @@ Instruction & warning labels showing correct operation (gloves, glasses).
 
                  
 
-|Functional Block	        |Physical Components / Subsystems      | Function Description
+|Functional Block	        |Physical Components / Subsystems      | Function Description|
 
-|Input Force Mechanism	        |Handle / Lever	                       |Converts manual hand force into mechanical motion.
+|Input Force Mechanism	        |Handle / Lever	                       |Converts manual hand force into mechanical motion.|
 
-|Force Transmission System	|Connecting Link / Lever Arm	       |Transfers motion from handle to punch ram. 
+|Force Transmission System	|Connecting Link / Lever Arm	       |Transfers motion from handle to punch ram. |
 
-|Punching Mechanism	        |Punch & Die Set	                |       Performs the actual cutting or punching operation on the workpiece.
+|Punching Mechanism	        |Punch & Die Set	                |       Performs the actual cutting or punching operation on the workpiece.|
 
-|Frame / Supporting Structure	|Machine Frame, Base Plate	       |Holds all components in alignment and provides rigidity.
+|Frame / Supporting Structure	|Machine Frame, Base Plate	       |Holds all components in alignment and provides rigidity.|
 
-|Workpiece Holding System	|Clamp or Worktable	               |Positions and supports the sheet metal under the punch.
+|Workpiece Holding System	|Clamp or Worktable	               |Positions and supports the sheet metal under the punch.|
 
-|Return Mechanism	        |Spring or Gravity Return	       |Returns the punch to its original position after punching.
+|Return Mechanism	        |Spring or Gravity Return	       |Returns the punch to its original position after punching.|
 
-|Waste Collection	        |Die Hole / Scrap Bin	               |Allows punched scrap to fall away safely.
+|Waste Collection	        |Die Hole / Scrap Bin	               |Allows punched scrap to fall away safely.|
 
 
 
@@ -123,8 +123,7 @@ Instruction & warning labels showing correct operation (gloves, glasses).
 4. RETURN CLUSTER:- Return punch to the original position after bringing it down.
 
 
-![WhatsApp Image 2025-10-30 at 12 57 46_3f9b6eca](https://github.com/user-attachments/assets/23d212fb-050d-4dc7-9f33-9425f382aa84)
-
+![WhatsApp Image 2025-10-30 at 12 57 46_bb06dc63](https://github.com/user-attachments/assets/1f07b464-58e9-4068-97ea-40f72a9269eb)
 
 
 # 5.6 INTERACTION BETWEEN THE SUBSYSTEMS
