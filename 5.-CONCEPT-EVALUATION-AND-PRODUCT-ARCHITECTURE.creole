@@ -75,19 +75,12 @@ Instruction & warning labels showing correct operation (gloves, glasses).
                  
 
 |Functional Block	        |Physical Components / Subsystems      | Function Description|
-
 |Input Force Mechanism	        |Handle / Lever	                       |Converts manual hand force into mechanical motion.|
-
 |Force Transmission System	|Connecting Link / Lever Arm	       |Transfers motion from handle to punch ram. |
-
-|Punching Mechanism	        |Punch & Die Set	                |       Performs the actual cutting or punching operation on the workpiece.|
-
+|Punching Mechanism	        |Punch & Die Set	               | Performs the actual cutting or punching operation on the workpiece.|
 |Frame / Supporting Structure	|Machine Frame, Base Plate	       |Holds all components in alignment and provides rigidity.|
-
 |Workpiece Holding System	|Clamp or Worktable	               |Positions and supports the sheet metal under the punch.|
-
 |Return Mechanism	        |Spring or Gravity Return	       |Returns the punch to its original position after punching.|
-
 |Waste Collection	        |Die Hole / Scrap Bin	               |Allows punched scrap to fall away safely.|
 
 
@@ -197,6 +190,10 @@ It ensures safety and precision in operation.
 After punching, scrap material or cut piece is removed by the waste removal subsystem (ejector, chute, or air blast).
 
 This clears the work area for the next cycle.
+
+
+![WhatsApp Image 2025-10-30 at 13 07 46_dbd9095c](https://github.com/user-attachments/assets/73e162bb-8564-4cdf-8f28-af126cf11ef1)
+
 
 
 
