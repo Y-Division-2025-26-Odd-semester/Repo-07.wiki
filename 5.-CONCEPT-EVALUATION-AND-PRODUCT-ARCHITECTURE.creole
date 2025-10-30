@@ -122,14 +122,14 @@ Instruction & warning labels showing correct operation (gloves, glasses).
 
 
 Totally there are 8 subsystems
-1. Power subsystem :to provide force required for punching.
-2. Transmission subsystem : to transmit or to transfer the force from the power source to the punch.
-3. Control : To control the motion and operation of the machine.
-4. Holding subsystem :To hold the workpeice.
-5. Positioning subsystem: To position the sheet correctly.
-6. Punching subsystem : to perform actual sub function.
-7. Frame subsystem: To provide the structure.
-8. Waste removal : To remove the punched scrape.
+|1. |Power subsystem :to provide force required for punching.|
+|2. |Transmission subsystem : to transmit or to transfer the force from the power source to the punch.|
+|3. |Control : To control the motion and operation of the machine.|
+|4. |Holding subsystem :To hold the workpeice.|
+|5. |Positioning subsystem: To position the sheet correctly.|
+|6. |Punching subsystem : to perform actual sub function.|
+|7. |Frame subsystem: To provide the structure.|
+|8. |Waste removal : To remove the punched scrape.|
 
 
 
