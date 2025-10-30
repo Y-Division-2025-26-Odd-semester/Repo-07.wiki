@@ -38,7 +38,7 @@
  
 
   PROBLEM DEFINITION 01:-
-according to the clients objectives  punching machine should be manual not automatic should be able to port it easily ,less human          power should be used the punching should be effective, Child friendly,low manual effort and should produce high production.  
+according to the design objectives  punching machine should be manual not automatic should be able to port it easily ,less human          power should be used the punching should be effective, Child friendly,low manual effort and should produce high production.  
 
 
 
@@ -57,7 +57,7 @@ according to the clients objectives  punching machine should be manual not autom
  
 Problem definition 02;- 
 
-About the clients constraints the machine should cost less than 3000,weigh less than 3kg,dimension less than 2*2*2 (feet),material thickness used will be less than 1 cm,height less than 3 feet. 
+according to the design constraints the machine should cost less than 3000,weigh less than 3kg,dimension less than 2*2*2 (feet),material thickness used will be less than 1 cm,height less than 3 feet. 
 
 # 3.4 IDENTIFYING CLIENTS FUNCTIONS:-
 
@@ -71,7 +71,7 @@ Machine should punch,and should remove the scrape materials store the waste mate
  
 TOTAL MAIN PROBLEM DEFINITION:- 
 
-According to the clients objectives  punching machine should be manual not automatic should be portable , or easily portable and less human power should be used ,should have simple design so that everyone can use,should punch clean and neat holes,should punch correctly without wasting extra paper,should have less maintenance,low manual effort and should have high production ,should be safe to use.should punch square and circles.
+according to clients design punching machine should be manual not automatic should be portable , or easily portable and less human power should be used ,should have simple design so that everyone can use,should punch clean and neat holes,should punch correctly without wasting extra paper,should have less maintenance,low manual effort and should have high production ,should be safe to use.should punch square and circles.
 the cost of the  machine should be less than 3000 rupees,the weight should be under 3 kg,the dimensions should be less than 2*2*2*(feet),it should punch paper thickness of 1 cm,the height should be less than 3 feet, 
 Machine should punch hole in the paper .And it should remove the scrape material.   
   
