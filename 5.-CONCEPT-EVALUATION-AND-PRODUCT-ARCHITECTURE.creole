@@ -1,23 +1,17 @@
 # 5.1 PUGH CHART
 
 Write Pugh chart for the 4 alternative designs shown in figures
-Design Objective    Weights            | Manual | Mechanical | Flywheel | Hydraulics
 
-Safety                                 |"+"  ||DATUM       | "-"      | "+"|
+|Design Objective Weights        | Manual | Mechanical | Flywheel | Hydraulics|
+|Safety                                 |"+"  |DATUM       | "-"      | "+"|
+|Ease of use                            |"+"  | DATUM       |"-"       |"+"|
+|Portability                            |"++" |DATUM       |"-"       |"-"|
+|Use of standard parts                  |"+"  |DATUM       |"+"       |"+"|
+|Cost                                   |"++" |DATUM       |0         |"-"|
+|Score(+)                               |36   |                |6         |22|
+|Score (-)                              | 0   |              | -24       |-11|
+|Total                                  | 36  |    0           |-15        | 11|
 
-Ease of use                            |"+"  | |DATUM       |"-"       |"+"|
-
-Portability                            |"++" | |DATUM       |"-"       |"-"|
-
-Use of standard parts                  |"+"  | |DATUM       |"+"       |"+"|
-
-Cost                                   |"++" | |DATUM       |0         |"-"|
-
-Score(+)                               |36   |                |6         |22|
-
-Score (-)                              | 0   |              | -24       |-11|
-Total                                  | 36  |    0           |-15        | 11|
-|
 
 #5.2 JUSTIFICATION FOR THE SCORE GIVEN
 
