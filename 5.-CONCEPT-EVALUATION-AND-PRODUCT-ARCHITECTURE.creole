@@ -118,7 +118,7 @@ Instruction & warning labels showing correct operation (gloves, glasses).
 
 ![507805782-662a30b8-9e3d-447c-aacb-75c107094947](https://github.com/user-attachments/assets/5c6f4911-6ce5-42bc-95f0-4ac225bcb158)
 
-# 5.6 INTERACTION BETWEEN THE SUBSYSTEMS
+# 5.6 LIST OF SUBSYSTEMS
 
 
 Totally there are 8 subsystems
@@ -133,7 +133,7 @@ Totally there are 8 subsystems
 
 
 
- Interaction Between Subsystems in a Punching Machine
+ #Interaction Between Subsystems in a Punching Machine
 
  1. Power Subsystem → Transmission Subsystem
 
