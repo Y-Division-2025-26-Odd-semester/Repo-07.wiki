@@ -34,6 +34,8 @@
 
 
 
+
+
   PROBLEM DEFINITION 01:-
 according to the design objectives  punching machine should be manual not automatic should be able to port it easily ,less human          power should be used the punching should be effective, Child friendly,low manual effort and should produce high production.  
 
