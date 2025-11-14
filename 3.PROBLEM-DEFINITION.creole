@@ -40,14 +40,20 @@ according to the design objectives  punching machine should be manual not automa
 
 
 
+
+
+
 **#  3.3 IDENTIFYING CLIENTS CONSTRAINTS:-**
 
 
 
 
-Problem definition 02;- 
+PROBLEM DEFINATION 02;- 
 
 according to the design constraints the machine should cost less than 3000,weigh less than 3kg,dimension less than 2*2*2 (feet),material thickness used will be less than 1 cm,height less than 3 feet. 
+
+
+
 
 
 
