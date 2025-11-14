@@ -1,5 +1,7 @@
 # NEED STATEMENT :- PUNCHING MACHINE.
 
+
+
 **#3.1 OUESTIONS AND ANSWERS**
 
 |1| Should the machine be automatic or manual?|                The machine should be manual | Objective|
@@ -29,6 +31,9 @@
 
 **# 3.2 IDENTIFYING CLIENTS OBJECTIVES:-**
 
+
+
+
   PROBLEM DEFINITION 01:-
 according to the design objectives  punching machine should be manual not automatic should be able to port it easily ,less human          power should be used the punching should be effective, Child friendly,low manual effort and should produce high production.  
 
@@ -37,11 +42,18 @@ according to the design objectives  punching machine should be manual not automa
 
 **#  3.3 IDENTIFYING CLIENTS CONSTRAINTS:-**
 
+
+
+
 Problem definition 02;- 
 
 according to the design constraints the machine should cost less than 3000,weigh less than 3kg,dimension less than 2*2*2 (feet),material thickness used will be less than 1 cm,height less than 3 feet. 
 
+
+
 **# 3.4 IDENTIFYING CLIENTS FUNCTIONS:-**
+
+
 
 ** **
 **TOTAL MAIN PROBLEM DEFINITION:- **
