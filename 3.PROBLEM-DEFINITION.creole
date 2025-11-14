@@ -1,6 +1,6 @@
 # NEED STATEMENT :- PUNCHING MACHINE.
 
-# 3.1 OUESTIONS AND ANSWERS
+#******** 3.1 OUESTIONS AND ANSWERS
 
 |1| Should the machine be automatic or manual?|                The machine should be manual | Objective|
 |2| Whether the machine should be portable?                  | The machine should be portable | Objective|
